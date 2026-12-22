@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>見たくないニュースを消す｜Yahoo!ニュースの記事やコメントを非表示にする iPhone・Chrome 用の拡張機能</title>
+<meta name="description" content="iPhoneのSafariとPCのChromeで、Yahoo!ニュース・Yahoo! JAPAN・海外のYahoo!・Fox Newsの見たくない記事を、配信元やキーワードで自動で非表示にする拡張機能。Yahoo!ニュースのコメントも投稿者ごとに非表示にできます。無料。">
+<link rel="canonical" href="https://tribest-llc.com/newsfilter/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="見たくないニュースを消す">
+<meta property="og:description" content="Yahoo!ニュースなどの見たくない記事やコメントを、配信元・キーワード・投稿者で非表示にする iPhone（Safari）・Chrome 用の拡張機能。">
+<meta property="og:url" content="https://tribest-llc.com/newsfilter/">
+<meta property="og:image" content="https://tribest-llc.com/newsfilter/img/03-clean.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "見たくないニュースを消す",
+      "alternateName": "Hide Unwanted News",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "iPhoneのSafariで、Yahoo! JAPAN・Yahoo!ニュース・海外のYahoo!・Fox Newsの見たくない記事を配信元やキーワードで非表示にし、Yahoo!ニュースのコメントを投稿者ごとに非表示にするSafari機能拡張。",
+      "url": "https://apps.apple.com/jp/app/id6823546987",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+      "publisher": { "@type": "Organization", "name": "TRIBEST LLC", "url": "https://tribest-llc.com/" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "見たくないニュースを消す（Chrome版）",
+      "operatingSystem": "Chrome",
+      "applicationCategory": "BrowserApplication",
+      "description": "PCのChromeで、Yahoo! JAPAN・Yahoo!ニュース・海外のYahoo!の見たくない記事を配信元やキーワードで非表示にし、コメントを投稿者ごとに非表示にする拡張機能。",
+      "url": "https://chromewebstore.google.com/detail/pkcnfkdbplmflaajopekjhomcgfokkjn",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+      "publisher": { "@type": "Organization", "name": "TRIBEST LLC", "url": "https://tribest-llc.com/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Yahoo!ニュースで特定の配信元やキーワードの記事を非表示にできますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "できます。「見たくないニュースを消す」に配信元（媒体名）やキーワードを登録すると、Yahoo! JAPANのトップページやYahoo!ニュースの記事一覧から、それを含む記事が自動で消えます。iPhoneのSafariとPCのChromeで使えます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "Yahoo!ニュースのコメントを、特定の人だけ非表示にできますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "できます。コメントの横に出る「非表示」ボタンを押すと、その人のコメントと、そのコメントへの返信が消えます。" }
+        },
+        {
+          "@type": "Question",
+          "name": "Yahoo!ニュースのコメント欄そのものを消せますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "できます。設定の「記事ページのコメント欄を非表示」をオンにすると、記事ページのコメント欄が表示されなくなります（iPhone版では、最初の500ページなど、残りページがあるときに使える機能です）。" }
+        },
+        {
+          "@type": "Question",
+          "name": "Yahoo!のアプリの中でも使えますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "使えません。iPhoneではSafari、PCではChromeで開いたページだけが対象です。Yahoo!ニュースのアプリの中では動きません。" }
+        },
+        {
+          "@type": "Question",
+          "name": "料金はかかりますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "無料です。iPhone版は最初の500ページ分すべての機能が使え、アプリで動画広告を見るとページが増えます。使い切っても基本の機能はずっと使えます。Chrome版は現在すべての機能が無料です。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+                 "Hiragino Kaku Gothic ProN", "Segoe UI", Meiryo, sans-serif;
+    line-height: 1.9;
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 .4rem; }
+  .lead { font-size: 1.05rem; margin-top: .4rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.6rem; color: #0f766e; }
+  h3 { font-size: 1rem; margin: 1.6rem 0 .3rem; }
+  p { margin: .6rem 0; }
+  ul, ol { padding-left: 1.3rem; }
+  li { margin: .3rem 0; }
+  a { color: #0f766e; }
+  .back { font-size: .9rem; margin-bottom: 2rem; }
+  .get { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.4rem 0; }
+  .get a {
+    display: inline-block; padding: .7rem 1.2rem; border-radius: .6rem;
+    background: #0f766e; color: #fff; text-decoration: none; font-weight: 600;
+  }
+  .get a.sub { background: transparent; color: #0f766e; border: 1px solid #0f766e; }
+  .shots { display: flex; gap: .8rem; overflow-x: auto; margin: 1.4rem 0; }
+  .shots img { width: 13rem; height: auto; border-radius: .8rem; flex: none; }
+  table { border-collapse: collapse; width: 100%; margin: .8rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #ddd; padding: .5rem .7rem; text-align: left; vertical-align: top; }
+  th { background: #f4f4f4; }
+  .note { font-size: .9rem; color: #555; }
+  footer { margin-top: 3rem; padding-top: 1.5rem;
+           border-top: 1px solid #e5e5e5; font-size: .9rem; color: #666; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #141414; }
+    h2, a { color: #5eead4; }
+    .get a { background: #5eead4; color: #0b2e2b; }
+    .get a.sub { background: transparent; color: #5eead4; border-color: #5eead4; }
+    th, td { border-color: #333; }
+    th { background: #1f1f1f; }
+    .note { color: #aaa; }
+    footer { border-color: #333; color: #999; }
+  }
+</style>
+</head>
+<body>
+<p class="back"><a href="../">&larr; TRIBEST LLC</a></p>
+
+<h1>見たくないニュースを消す</h1>
+<p class="lead">
+  Yahoo!ニュース、Yahoo!リアルタイム検索などで、見たくない記事やコメントを自動で非表示にする拡張機能です。
+  配信元（媒体名）やキーワードを登録するだけで、それを含む記事が一覧から消えます。
+  コメントは、投稿者ごとに非表示にできます。
+  iPhoneのSafariと、PCのChromeで使えます。無料です。
+</p>
+
+<div class="get">
+  <a href="https://apps.apple.com/jp/app/id6823546987">iPhone版（App Store）</a>
+  <a class="sub" href="https://chromewebstore.google.com/detail/pkcnfkdbplmflaajopekjhomcgfokkjn">PC版（Chromeウェブストア）</a>
+</div>
+
+<div class="shots">
+  <img src="img/01-cluttered.jpg" alt="見たくない記事が多いニュースの一覧" width="600" height="1303">
+  <img src="img/03-clean.jpg" alt="登録した配信元やキーワードの記事が消えて、すっきりした一覧" width="600" height="1303">
+  <img src="img/06-comments.jpg" alt="コメントの横の「非表示」ボタンを押して、その投稿者のコメントを非表示にするところ" width="600" height="1303">
+</div>
+<p class="note">画面は説明用に作った架空のページです。</p>
+
+<h2>こんなときに</h2>
+<ul>
+  <li>Yahoo!ニュースのトップに苦手な媒体の記事や興味のない話題の記事がたくさん並ぶので、非表示にしたい</li>
+  <li>スポーツの結果やドラマの展開を、見る前に知りたくない（ネタバレを避けたい）</li>
+  <li>Yahoo!ニュースのコメント欄でいつも同じ人の書き込みが目について疲れるので、この人のコメントを非表示にしたい</li>
+  <li>Yahoo!リアルタイム検索に宣伝やスパムが多すぎて見づらいので非表示にしたい</li>
+  <li>記事は読みたいけれど、コメント欄そのものは見たくない</li>
+</ul>
+
+<h2>できること</h2>
+<h3>Yahoo! JAPAN・Yahoo!ニュース</h3>
+<ul>
+  <li>配信元（媒体名）や、タイトルに含まれるキーワードで記事を非表示。トップページの各タブ、Yahoo!ニュースの記事一覧、記事ページの下の記事一覧に効きます</li>
+  <li>コメントの横に出る「非表示」ボタンを押すと、その人のコメントと、そのコメントへの返信が消えます</li>
+  <li>記事ページのコメント欄を、まるごと非表示にもできます</li>
+</ul>
+<h3>Yahoo!リアルタイム検索</h3>
+<ul>
+  <li>投稿を、投稿者（表示名・@ID）で非表示</li>
+  <li>投稿を、本文に含まれるキーワードで非表示</li>
+  <li>人気ポストやつぶやきピックアップなどの一覧も、キーワードで非表示</li>
+</ul>
+<h3>海外のYahoo!（yahoo.com）</h3>
+<ul>
+  <li>配信元や、タイトルに含まれるキーワードで記事を非表示。トップページとニュースの一覧に効きます</li>
+  <li>コメントの横に出る「非表示」ボタンで、その人のコメントと返信を非表示</li>
+  <li>記事ページのコメント欄を、まるごと非表示にもできます</li>
+</ul>
+<h3>Fox News（iPhone版のみ）</h3>
+<ul>
+  <li>メニューの分類（Politics、Opinionなど）や、見出しの上のラベル（NFLなど）で記事を非表示</li>
+  <li>タイトルに含まれるキーワードで記事を非表示</li>
+  <li>記事ページのコメント欄を、まるごと非表示にもできます</li>
+</ul>
+<h3>上のサイトに共通の機能</h3>
+<ul>
+  <li>正規表現でまとめて指定（例：<code>/セール|クーポン/</code>）</li>
+  <li>キーワードはサイトごとに設定。あるサイト用のキーワードが、別のサイトの記事を消すことはありません</li>
+  <li>消さずに薄く表示して、何が消えたかを確かめることもできます</li>
+  <li>非表示にした人やキーワードは、設定画面からいつでも元に戻せます。ログインはいりません</li>
+  <li>フィルターのオン・オフをワンタッチで切り替え</li>
+  <li>設定をファイルに書き出して、機種変更や、iPhoneとPCの間で共有</li>
+</ul>
+
+<h2>対応しているサイトと料金</h2>
+<table>
+  <tr><th></th><th>iPhone版（Safari）</th><th>PC版（Chrome）</th></tr>
+  <tr><th>Yahoo! JAPAN・Yahoo!ニュース</th><td>対応</td><td>対応</td></tr>
+  <tr><th>Yahoo!ニュースのコメント</th><td>対応</td><td>対応</td></tr>
+  <tr><th>海外のYahoo!（yahoo.com）とコメント</th><td>対応</td><td>対応</td></tr>
+  <tr><th>Yahoo!リアルタイム検索</th><td>対応</td><td>対応</td></tr>
+  <tr><th>Fox News</th><td>対応</td><td>—</td></tr>
+  <tr><th>料金</th>
+      <td>無料。最初の500ページ分はすべての機能が使え、アプリで動画広告を見るとページが増えます。使い切っても、それぞれの欄に5個まで（コメントの投稿者は5人まで）の基本の機能はずっと使えます</td>
+      <td>現在、すべての機能が無料</td></tr>
+</table>
+<p class="note">
+  iPhone版はSafari専用です。Chromeなどほかのブラウザや、Yahoo!ニュースのアプリの中では使えません。
+  PC版はGoogle Chromeで使えます。
+</p>
+
+<h2>使い方（iPhone）</h2>
+<ol>
+  <li>App Storeから「見たくないニュースを消す」を入れる</li>
+  <li>「設定」アプリ →「アプリ」→「Safari」→「機能拡張」で「見たくないニュースを消す」をタップし、「機能拡張を許可」をオンにする</li>
+  <li>下の「アクセス権」にあるサイトを、それぞれ「許可」にする</li>
+  <li>SafariでYahoo!ニュースなどを開き、画面の端の歯車のボタンから、非表示にしたい配信元やキーワードを登録する</li>
+</ol>
+
+<h2>使い方（PC）</h2>
+<ol>
+  <li>Chromeウェブストアから「見たくないニュースを消す」を追加する</li>
+  <li>ChromeでYahoo!ニュースなどを開き、画面の右下の歯車のボタンをクリックする</li>
+  <li>非表示にしたい配信元やキーワードを1行に1つずつ入力し、「保存」を押す</li>
+</ol>
+
+<h2>よくある質問</h2>
+<h3>Yahoo!ニュースで特定の配信元やキーワードの記事を非表示にできますか？</h3>
+<p>
+  できます。配信元（媒体名）やキーワードを登録すると、Yahoo! JAPANのトップページやYahoo!ニュースの記事一覧から、それを含む記事が自動で消えます。
+</p>
+<h3>Yahoo!ニュースのコメントを、特定の人だけ非表示にできますか？</h3>
+<p>
+  できます。コメントの横に出る「非表示」ボタンを押すと、その人のコメントと、そのコメントへの返信が消えます。
+</p>
+<h3>Yahoo!ニュースのコメント欄そのものを消せますか？</h3>
+<p>
+  できます。設定の「記事ページのコメント欄を非表示」をオンにすると、記事ページのコメント欄が表示されなくなります（iPhone版では、最初の500ページなど、残りページがあるときに使える機能です）。
+</p>
+<h3>Yahoo!のアプリの中でも使えますか？</h3>
+<p>
+  使えません。iPhoneではSafari、PCではChromeで開いたページだけが対象です。
+</p>
+<h3>登録した内容や閲覧履歴が送信されることはありますか？</h3>
+<p>
+  ありません。登録したキーワードや投稿者、設定は、お使いのiPhoneやPCの中だけに保存されます。
+  拡張機能が閲覧履歴や記事の内容を集めたり、送ったりすることはありません。
+  詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。
+</p>
+<h3>うまく動かないときは？</h3>
+<p>
+  サイトの作りが変わると、一時的に正しく動かないことがあります。その場合はアップデートで対応します。
+  <a href="support.html">サポートページ</a>の手順を確かめるか、
+  <a href="mailto:contact@tribest-llc.com">contact@tribest-llc.com</a> までお知らせください。
+</p>
+
+<footer>
+  <p>
+    提供：<a href="../">TRIBEST LLC</a> ／
+    <a href="support.html">サポート</a> ／
+    <a href="privacy.html">プライバシーポリシー（iPhone版）</a> ／
+    <a href="chrome/privacy.html">プライバシーポリシー（Chrome版）</a>
+  </p>
+  <p>
+    本アプリはLINEヤフー株式会社、Yahoo Inc.、Fox News Network, LLCとは関係ありません。
+    Yahoo!、Yahoo! JAPAN、Fox Newsは、各社の商標または登録商標です。
+  </p>
+</footer>
+</body>
+</html>
